@@ -1,0 +1,27 @@
+[versions]
+paper = "1.21.11-R0.1-SNAPSHOT"
+packetevents = "2.14.0"
+placeholder-api = "2.11.7"
+lombok = "1.18.42"
+caffeine = "3.2.3"
+cloud-paper = "2.0.1"
+cloud-annotations = "2.1.0"
+plugin-yml = "0.8.0"
+run-paper = "3.0.2"
+shadow = "9.3.1"
+
+[libraries]
+paper-api = { module = "io.papermc.paper:paper-api", version.ref = "paper" }
+packetevents-spigot = { module = "com.github.retrooper:packetevents-spigot", version.ref = "packetevents" }
+packetevents-api = { module = "com.github.retrooper:packetevents-api", version.ref = "packetevents" }
+packetevents-netty = { module = "com.github.retrooper:packetevents-netty-common", version.ref = "packetevents" }
+placeholder-api = { module = "me.clip:placeholderapi", version.ref = "placeholder-api" }
+lombok = { module = "org.projectlombok:lombok", version.ref = "lombok" }
+caffeine = { module = "com.github.ben-manes.caffeine:caffeine", version.ref = "caffeine" }
+cloud-paper = { module = "org.incendo:cloud-paper", version.ref = "cloud-paper" }
+cloud-annotations = { module = "org.incendo:cloud-annotations", version.ref = "cloud-annotations" }
+
+[plugins]
+plugin-yml = { id = "de.eldoria.plugin-yml.paper", version.ref = "plugin-yml" }
+run-paper = { id = "xyz.jpenilla.run-paper", version.ref = "run-paper" }
+shadow = { id = "com.gradleup.shadow", version.ref = "shadow" }

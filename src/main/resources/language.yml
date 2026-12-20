@@ -1,0 +1,29 @@
+prefix: "<#FFF371><bold>ARMOR</bold></<#FFF371>> <gray>▶</gray> <white>"
+
+messages:
+  armor_hidden:
+    enabled: true
+    type: chat
+    chat:
+      text: "<prefix> Your armor is now hidden from everyone."
+
+  armor_shown:
+    enabled: true
+    type: chat
+    chat:
+      text: "<prefix> Your armor is now visible to everyone again."
+
+  cooldown:
+    enabled: true
+    type: chat
+    chat:
+      text: "<prefix> Please wait <seconds>s before toggling your armor visibility again."
+
+  reloaded:
+    enabled: true
+    type: chat
+    chat:
+      text: "<prefix> The configuration has been successfully reloaded in <time_taken>ms."
+
+# do not change
+config_version: 1

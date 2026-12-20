@@ -1,0 +1,27 @@
+# every helmet, chestplate, leggings and boots material is hidden.
+armor:
+  # whether players who never toggled start with hidden armor
+  default_hidden: false
+
+  # who stops seeing the armor of a player that hid it
+  hide_from:
+    self: true
+    others: true
+
+  # keep armor hidden while invisible (makes the player completely unseeable)
+  hide_when_invisible: false
+
+  # world names where armor is always shown
+  disabled_worlds:
+    - arena
+
+elytra:
+  hide: false
+  show_while_gliding: true
+
+command:
+  # wait time between toggles. 0 turns it off
+  cooldown_seconds: 5
+
+# do not change
+config_version: 1
